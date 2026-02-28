@@ -1,40 +1,33 @@
 "use client"
 
 import Link from "next/link"
-import { Shield, Menu, X, LogIn } from "lucide-react"
+import {Menu, X, LogIn } from "lucide-react"
 import { useState } from "react"
 import { Button } from "../ui/button"
-
+import Image from "next/image"
 export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border bg-background/80 backdrop-blur-md">
+    <header className="sticky top-0 z-50 border-b border-border bg-nav-background backdrop-blur-md">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
         <Link href="/" className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-primary">
-            <Shield className="h-6 w-6 text-primary-foreground" />
-          </div>
+              <Image src="/sentinel-icon.png" alt="Sentinel One Logo" width={40} height={40} />
           <div>
             <span className="text-lg font-bold tracking-tight text-foreground">Sentinel One</span>
-            <span className="ml-2 rounded-md bg-secondary px-2 py-0.5 text-xs font-medium text-secondary-foreground">
-              Correctional
-            </span>
+
           </div>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Main navigation">
-          <a href="#problem" className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">
+          <a href="#problem" className="text-sm font-medium text-foreground transition-colors hover:text-foreground">
             Problem
           </a>
-          <a href="#solution" className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">
+          <a href="#solution" className="text-sm font-medium text-foreground transition-colors hover:text-foreground">
             Solution
           </a>
-          <a href="#how-it-works" className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">
+          <a href="#how-it-works" className="text-sm font-medium text-foreground transition-colors hover:text-foreground">
             How It Works
-          </a>
-          <a href="#security" className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground">
-            Security
           </a>
         </nav>
 
@@ -64,13 +57,13 @@ export function Header() {
       {mobileMenuOpen && (
         <div className="border-t border-border bg-background px-6 py-4 md:hidden">
           <nav className="flex flex-col gap-4" aria-label="Mobile navigation">
-            <a href="#problem" className="text-sm font-medium text-muted-foreground" onClick={() => setMobileMenuOpen(false)}>
+            <a href="#problem" className="text-sm font-medium text-foreground" onClick={() => setMobileMenuOpen(false)}>
               Problem
             </a>
-            <a href="#solution" className="text-sm font-medium text-muted-foreground" onClick={() => setMobileMenuOpen(false)}>
+            <a href="#solution" className="text-sm font-medium text-foreground" onClick={() => setMobileMenuOpen(false)}>
               Solution
             </a>
-            <a href="#how-it-works" className="text-sm font-medium text-muted-foreground" onClick={() => setMobileMenuOpen(false)}>
+            <a href="#how-it-works" className="text-sm font-medium text-foreground" onClick={() => setMobileMenuOpen(false)}>
               How It Works
             </a>
             <div className="flex flex-col gap-2 pt-2">

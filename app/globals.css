@@ -2,7 +2,12 @@
 
 :root {
   --background: #F9FAFB;
-  --foreground: #171717;
+  --foreground: #1a396a;
+  --destructive: #ef4444;
+  --border: #1e3a5f;
+  --accent: #10b981;
+  --accent-foreground: #ffffff;
+  --destructive-foreground: #ffffff;
 }
 
 @theme inline {
@@ -15,7 +20,8 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --background: #F9FAFB;
-    --foreground: #3B82F6;
+    --nav-background: #ffffff;
+    --foreground: #1a396a;
   }
 }
 
